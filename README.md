@@ -78,3 +78,4 @@ npm run tauri dev
 - **Stage 5 (Pending):** Native Windows (`SetupAPI` / PnP / signed filter driver) and macOS (`IOKit` / Disk Arbitration / `EndpointSecurity` / `DriverKit`) integrations.
 # USB-Guardian
 # USB-Guardian
+# USB-Guardian
