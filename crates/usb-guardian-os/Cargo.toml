@@ -1,0 +1,16 @@
+[package]
+name = "usb-guardian-os"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Cross-platform USB observation and enforcement trait boundaries for USB Guardian."
+
+[lints]
+workspace = true
+
+[dependencies]
+chrono.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+usb-guardian-core = { path = "../usb-guardian-core" }

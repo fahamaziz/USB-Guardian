@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Least-privilege capability set for USB Guardian main window. No shell or arbitrary filesystem access.","local":true,"windows":["main"],"permissions":["core:default"]}}

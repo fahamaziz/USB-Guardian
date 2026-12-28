@@ -1,0 +1,16 @@
+[package]
+name = "usb-guardian-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Background service skeleton and versioned IPC protocol for USB Guardian (Stage 3/4)."
+
+[lints]
+workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+usb-guardian-core = { path = "../usb-guardian-core" }
+usb-guardian-os = { path = "../usb-guardian-os" }
