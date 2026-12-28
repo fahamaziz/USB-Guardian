@@ -77,5 +77,4 @@ npm run tauri dev
 - **Stage 4 (Pending):** Independent privileged daemon, system tray (`libayatana-appindicator3`), opt-in login autostart, graceful shutdown/recovery.
 - **Stage 5 (Pending):** Native Windows (`SetupAPI` / PnP / signed filter driver) and macOS (`IOKit` / Disk Arbitration / `EndpointSecurity` / `DriverKit`) integrations.
 # USB-Guardian
-# USB-Guardian
-# USB-Guardian
+
