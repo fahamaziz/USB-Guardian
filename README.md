@@ -11,19 +11,16 @@ Cross-platform USB device permission manager built with **Rust**, **Tauri 2**, *
 ## Screenshots
 
 ### Dashboard
-![USB Guardian Dashboard](screenshots/dashboard.png)
+![USB Guardian Dashboard](screenshots/Dashboard.png)
 
 ### Connected Devices
-![Connected Devices](screenshots/connected-devices.png)
+![Connected Devices](screenshots/conneted-devices.png)
 
-### Device Permissions
-![Device Permissions](screenshots/device-permissions.png)
+### Activity Log
+![Activity Log](screenshots/activity-log.png)
 
-### Trusted Devices
-![Trusted Devices](screenshots/trusted-devices.png)
-
-### Device Blocking
-![Device Blocking](screenshots/device-blocking.png)
+### Security Settings
+![Security Settings](screenshots/security-settings.png)
 
 ## Goals
 
