@@ -8,6 +8,23 @@ Cross-platform USB device permission manager built with **Rust**, **Tauri 2**, *
 > It does **not** currently modify kernel USB authorization, udev rules, USBGuard policies, or system services.
 > Real enforcement belongs in the privileged background daemon planned for **Stage 3 & Stage 4** — a desktop UI alone cannot protect a computer from malicious USB devices.
 
+## Screenshots
+
+### Dashboard
+![USB Guardian Dashboard](screenshots/dashboard.png)
+
+### Connected Devices
+![Connected Devices](screenshots/connected-devices.png)
+
+### Device Permissions
+![Device Permissions](screenshots/device-permissions.png)
+
+### Trusted Devices
+![Trusted Devices](screenshots/trusted-devices.png)
+
+### Device Blocking
+![Device Blocking](screenshots/device-blocking.png)
+
 ## Goals
 
 - Control access to newly connected USB devices before drivers bind or storage mounts.
